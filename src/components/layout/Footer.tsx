@@ -20,7 +20,7 @@ const LinkedinIcon = ({ className }: { className?: string }) => (
 
 export const Footer = () => {
   return (
-    <Section className="py-12 md:py-16 bg-obsidian border-t border-white/5">
+    <Section animate={false} className="py-12 md:py-16 bg-obsidian border-t border-white/5">
       <div className="bg-[#0D1117] border border-white/10 rounded-xl p-6 font-mono text-sm max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
         
         <div className="flex items-center gap-3 text-slate-300">
